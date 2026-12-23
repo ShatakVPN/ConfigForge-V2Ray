@@ -1,6 +1,1 @@
-trojan://Aimer@167.68.4.199:2053?ed=2560&eh=Sec-WebSocket-Protocol&host=epge.muarua.filegear-sg.me&path=%2F%3Fproxyip%3Dts.hpc.tw&sni=epge.muarua.filegear-sg.me&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20938645
-trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443?allowInsecure=1&host=proxy.csctvawtfagent.com&path=/trojan-cf&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20630427
-trojan://eabf1999fefbb7d2@172.67.205.222:2087?alpn=http%2F1.1&ed=2560&eh=Sec-WebSocket-Protocol&fp=ios&host=waysi.waysi6688.workers.dev&path=%2Ftr%2FsMpzOZ0eWEt6jbZ1jjN3BaM7LLoQ&sni=WaYSi.wAYsI6688.WOrkeRS.deV&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20757935
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20561802
-trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20695159
-trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20355094
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&allowInsecure=1#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20363260
